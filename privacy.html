@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi · sosmed-cli</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p><a href="index.html">← sosmed-cli</a></p>
+  <h1>Kebijakan Privasi</h1>
+  <p class="meta">Berlaku sejak 17 Desember 2026</p>
+
+  <p>sosmed-cli adalah alat baris perintah pribadi yang berjalan di komputer penggunanya. Halaman ini menjelaskan data apa yang diakses dan bagaimana data itu diperlakukan.</p>
+
+  <h2>Data yang diakses</h2>
+  <p>Setelah pengguna memberi izin melalui layar persetujuan Google (OAuth), sosmed-cli memakai YouTube API Services untuk:</p>
+  <ul>
+    <li><strong>youtube.upload</strong>: mengunggah video yang dipilih pengguna ke channelnya sendiri.</li>
+    <li><strong>youtube.readonly</strong>: membaca informasi channel dan statistik video (judul, jumlah tayangan, suka, komentar, subscriber).</li>
+  </ul>
+
+  <h2>Penyimpanan data</h2>
+  <ul>
+    <li>Token akses OAuth disimpan hanya di komputer pengguna, di folder proyek lokal.</li>
+    <li>Data channel dan statistik hanya ditampilkan di terminal pengguna dan tidak disimpan di server mana pun.</li>
+    <li>sosmed-cli tidak memiliki server, tidak memakai analitik, dan tidak memasang cookie.</li>
+  </ul>
+
+  <h2>Berbagi data</h2>
+  <p>sosmed-cli tidak menjual, menyewakan, atau membagikan data pengguna kepada pihak mana pun. Data hanya dikirim langsung antara komputer pengguna dan server Google/YouTube.</p>
+
+  <h2>Mencabut akses</h2>
+  <p>Pengguna dapat mencabut akses kapan saja melalui <a href="https://myaccount.google.com/permissions">halaman izin Akun Google</a>, lalu menghapus file token di komputernya.</p>
+
+  <h2>Layanan Google dan YouTube</h2>
+  <p>Dengan memakai sosmed-cli, pengguna juga tunduk pada <a href="https://www.youtube.com/t/terms">Persyaratan Layanan YouTube</a> dan <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</p>
+  <p>Penggunaan dan pemindahan informasi yang diterima dari Google API oleh sosmed-cli mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, termasuk persyaratan Limited Use.</p>
+
+  <h2>Kontak</h2>
+  <p>Pertanyaan tentang kebijakan ini dapat disampaikan melalui <a href="https://github.com/bebekswa-art/sosmed-cli/issues">halaman issue GitHub</a>.</p>
+</main>
+<footer>sosmed-cli · <a href="terms.html">Syarat Penggunaan</a></footer>
+</body>
+</html>
